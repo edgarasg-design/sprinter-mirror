@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://edgarasg-design.github.io/sprinter-mirror/sprinter-mirror.apk",
-  "notes": "Šoninį meniu galima perkelti į dešinę pusę (Nustatymai → Meniu pusė) ir į jį pridėti savo programėlių (Nustatymai → Šoninio meniu programėlės): pasirink iš įdiegtų programėlių sąrašo su paieška, pašalink nereikalingas, keisk tvarką mygtukais Aukštyn/Žemyn. Numatytosios Telefonas/Žemėlapiai/Muzika/YouTube lieka ir veikia kaip anksčiau."
+  "notes": "Naujas „Sprinter Connect“ dizainas kaip nuotraukoje: viršutinė juosta su laikrodžiu, Wi-Fi būsena ir baterija, šoninis meniu (Pagrindinis, Muzika, Skambučiai, Programėlės, Automobilis, Nustatymai) ir 6 didelės kortelės. Brauk kairėn: 2-ame puslapyje ekrano siuntimas, žiūrėjimas/valdymas, būsena, atnaujinimai, YouTube ir pagalba; 3-iame — tavo programėlės. Visos senos funkcijos liko."
 }
