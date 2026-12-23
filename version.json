@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "apkUrl": "https://edgarasg-design.github.io/sprinter-mirror/sprinter-mirror.apk",
-  "notes": "Naujas „Sprinter Connect“ dizainas kaip nuotraukoje: viršutinė juosta su laikrodžiu, Wi-Fi būsena ir baterija, šoninis meniu (Pagrindinis, Muzika, Skambučiai, Programėlės, Automobilis, Nustatymai) ir 6 didelės kortelės. Brauk kairėn: 2-ame puslapyje ekrano siuntimas, žiūrėjimas/valdymas, būsena, atnaujinimai, YouTube ir pagalba; 3-iame — tavo programėlės. Visos senos funkcijos liko."
+  "notes": "Stiklo efekto HD ikonos: visos ikonos dabar su stiklo blizgesiu, gradientais, krašto šviesa ir šešėliais — kortelės, šoninis meniu, viršutinė juosta ir tavo programėlių ikonos ryškesnės ir aštresnės. Dizainas ir funkcijos kaip v1.9."
 }
